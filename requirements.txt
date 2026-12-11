@@ -1,0 +1,17 @@
+
+python-dotenv
+pydantic-settings
+
+google-genai
+streamlit
+
+sentence-transformers
+chromadb
+rank-bm25
+
+langchain-text-splitters
+
+pypdf
+python-docx
+
+pytest

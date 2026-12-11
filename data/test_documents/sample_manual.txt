@@ -1,0 +1,22 @@
+
+Network Troubleshooting Guide
+
+1. No Internet Connection
+
+If a computer cannot access the internet, first check whether the Wi-Fi connection is enabled.
+
+2. Router Restart
+
+Restart the router if the connection remains unavailable. Wait for the router to reconnect before testing the network.
+
+3. DNS Troubleshooting
+
+If websites cannot be accessed but the network is connected, check the DNS configuration.
+
+4. Slow Network
+
+Check the number of devices connected to the network. Too many connected devices may affect network performance.
+
+5. Security
+
+Never share Wi-Fi passwords with unauthorized users.
