@@ -150,3 +150,13 @@ python -m pytest -v
 - Advanced reranking techniques.
 - OCR support for scanned documents.
 - More advanced multi-step troubleshooting workflows.
+## Screenshots
+
+### Home
+![Home](screenshots/home.png)
+
+### Knowledge Base
+![Knowledge Base](screenshots/document-management.png)
+
+### Question Answering
+![Question Answering](screenshots/question-answering.png)
