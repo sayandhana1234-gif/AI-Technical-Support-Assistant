@@ -1,3 +1,4 @@
+
 from types import SimpleNamespace
 
 from app.core.rag_engine import INSUFFICIENT_INFORMATION_RESPONSE, RAGEngine
@@ -15,18 +16,18 @@ def _build_sample_store(persist_directory: str, collection_name: str) -> VectorS
     return store
 
 
-def test_rag_question_answering():
-    # Load and process the sample manual
+def test_rag_question_answering(tmp_path):
     chunks = process_document(
         "data/test_documents/sample_manual.txt"
     )
 
-    # Store chunks in the application's persistent database
-    store = VectorStore()
+    store = VectorStore(
+        collection_name="test_rag_question_answering",
+        persist_directory=str(tmp_path / "chroma_rag"),
+    )
     store.add_chunks(chunks)
 
-    # Ask a question using the RAG engine
-    engine = RAGEngine()
+    engine = RAGEngine(vector_store=store)
 
     result = engine.answer_question(
         "How can I troubleshoot an internet connection problem?"
